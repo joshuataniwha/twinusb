@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.twin
+reservoir.bin
+reservoir.bin.state
+*.pass
